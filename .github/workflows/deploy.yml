@@ -1,0 +1,217 @@
+name: Update and Deploy DJI Firmware DB
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+    inputs:
+      skip_history:
+        description: "Skip incremental historical module scan"
+        type: boolean
+        default: false
+      skip_encryption:
+        description: "Skip incremental encryption header probe"
+        type: boolean
+        default: false
+      encryption_scope:
+        description: "Encryption probe scope"
+        type: choice
+        options:
+          - all
+          - releases
+        default: all
+      deploy:
+        description: "Deploy built site to Cloudflare Pages"
+        type: boolean
+        default: true
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: djidb-update-deploy
+  cancel-in-progress: ${{ github.event_name == 'push' }}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Run Python unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Install web dependencies and verify frontend checks
+        working-directory: web
+        run: |
+          npm ci
+          npx tsc --noEmit
+          node scripts/verify-tar.mjs
+
+  update-and-deploy:
+    needs: test
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install ffmpeg for product thumbnails
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg
+
+      - name: Install frontend dependencies
+        working-directory: web
+        run: npm ci
+
+      - name: Restore local SQLite and image cache
+        uses: actions/cache/restore@v4
+        with:
+          path: data
+          key: djidb-data-v2-${{ github.ref_name }}-${{ github.run_id }}
+          restore-keys: |
+            djidb-data-v2-${{ github.ref_name }}-
+            djidb-data-v2-
+
+      - name: Run incremental collector and build static site
+        env:
+          PYTHONUNBUFFERED: "1"
+          DJI_APP_SECRET: ${{ secrets.DJI_APP_SECRET }}
+          EVENT_NAME: ${{ github.event_name }}
+          SKIP_HISTORY: ${{ github.event.inputs.skip_history }}
+          SKIP_ENCRYPTION: ${{ github.event.inputs.skip_encryption }}
+          ENCRYPTION_SCOPE: ${{ github.event.inputs.encryption_scope }}
+        run: |
+          if [ -z "${DJI_APP_SECRET// /}" ]; then
+            echo "::error::DJI_APP_SECRET secret is required."
+            exit 1
+          fi
+          ARGS=(run --workers 8 --history-workers 24 --encryption-workers 10 --force-build)
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            if [ "$SKIP_HISTORY" = "true" ]; then
+              ARGS+=(--skip-history)
+            fi
+            if [ "$SKIP_ENCRYPTION" = "true" ]; then
+              ARGS+=(--skip-encryption)
+            fi
+            if [ -n "$ENCRYPTION_SCOPE" ]; then
+              ARGS+=(--encryption-scope "$ENCRYPTION_SCOPE")
+            fi
+          fi
+          python -u -m collector "${ARGS[@]}"
+
+      - name: Checkpoint SQLite WAL before caching
+        if: always() && !cancelled()
+        run: |
+          mkdir -p data
+          python -c '
+          import pathlib, sqlite3
+          db = pathlib.Path("data/dji_firmware.db")
+          if db.is_file():
+              conn = sqlite3.connect(str(db))
+              conn.execute("PRAGMA wal_checkpoint(TRUNCATE);")
+              conn.close()
+          '
+
+      - name: Save updated SQLite and image cache
+        if: always() && !cancelled()
+        uses: actions/cache/save@v4
+        with:
+          path: data
+          key: djidb-data-v2-${{ github.ref_name }}-${{ github.run_id }}
+
+      - name: Prepare Cloudflare Pages bundle
+        run: |
+          cp resolver/worker-with-assets.js web/dist/_worker.js
+          cat <<'EOF' > web/dist/_routes.json
+          {
+            "version": 1,
+            "include": ["/config.json", "/api/resolve"],
+            "exclude": []
+          }
+          EOF
+
+      - name: Audit built static bundle
+        env:
+          DJI_APP_SECRET: ${{ secrets.DJI_APP_SECRET }}
+        run: |
+          python -c '
+          import json, os, pathlib, sys
+          dist = pathlib.Path("web/dist")
+          if not (dist / "index.html").is_file():
+              sys.exit("missing web/dist/index.html")
+          if not (dist / "_worker.js").is_file():
+              sys.exit("missing web/dist/_worker.js")
+          routes_path = dist / "_routes.json"
+          if not routes_path.is_file():
+              sys.exit("missing web/dist/_routes.json")
+          routes = json.loads(routes_path.read_text(encoding="utf-8"))
+          if routes.get("include") != ["/config.json", "/api/resolve"]:
+              sys.exit(f"unexpected _routes.json include: {routes}")
+          bad_exts = (".db", ".sqlite", ".sqlite3", ".db-wal", ".db-shm")
+          leaked_db = [str(p) for p in dist.rglob("*") if p.is_file() and p.name.endswith(bad_exts)]
+          if leaked_db:
+              sys.exit(f"database files leaked into web/dist: {leaked_db}")
+          secret = os.environ.get("DJI_APP_SECRET", "").strip().encode("ascii", errors="ignore")
+          if secret:
+              for p in dist.rglob("*"):
+                  if p.is_file() and p.suffix in (".json", ".js", ".html", ".css"):
+                      if secret in p.read_bytes():
+                          sys.exit(f"secret leaked into {p}")
+          print("dist audit OK")
+          '
+
+      - name: Deploy to Cloudflare Pages
+        if: github.event.inputs.deploy != 'false'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_PAGES_PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::warning::CLOUDFLARE_API_TOKEN is not configured; skipping Cloudflare Pages deploy."
+            exit 0
+          fi
+          PROJECT_NAME="${CLOUDFLARE_PAGES_PROJECT:-djidb}"
+          DEPLOY_ARGS=(pages deploy web/dist --branch=main)
+          if [ "$PROJECT_NAME" != "djidb" ]; then
+            DEPLOY_ARGS+=(--project-name="$PROJECT_NAME")
+          fi
+          if ! npx --yes wrangler@4 "${DEPLOY_ARGS[@]}"; then
+            sleep 2
+            npx --yes wrangler@4 pages project create "$PROJECT_NAME" --production-branch=main || true
+            sleep 2
+            npx --yes wrangler@4 "${DEPLOY_ARGS[@]}"
+          fi

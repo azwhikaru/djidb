@@ -1,0 +1,38 @@
+# Optional self-hosted Nginx snippet for serving web/dist/ alongside a
+# zero-bandwidth 302 resolver sidecar.
+#
+# Note: Only the static files in web/dist/ should be served. Never expose data/.
+
+server {
+    listen 80;
+    server_name firmware.example.com;
+
+    root /var/www/djidb/web/dist;
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+
+    # Optional: proxy /api/resolve to a local resolver (e.g. a small Node/Python
+    # service implementing the same GET ?url=... -> { "url": "<cdn>" } contract
+    # as resolver/cloudflare-worker.js, or directly to your Cloudflare Worker).
+    #
+    # location = /api/resolve {
+    #     proxy_pass https://dji-firmware-resolver.<your-subdomain>.workers.dev;
+    #     proxy_ssl_server_name on;
+    #     proxy_set_header Host dji-firmware-resolver.<your-subdomain>.workers.dev;
+    # }
+
+    # Optional runtime config to enable browser full-package TAR download:
+    # location = /config.json {
+    #     default_type application/json;
+    #     return 200 '{"resolverUrl":"/api/resolve"}';
+    # }
+
+    # Hard block any accidental dotfiles or SQLite files
+    location ~* \.(db|db-wal|db-shm|sqlite|sqlite3)$ {
+        deny all;
+        return 404;
+    }
+}

@@ -1,0 +1,2657 @@
+{
+  "seriesOrder": [
+    "Mini",
+    "Neo",
+    "Flip",
+    "Lito",
+    "Spark",
+    "Air",
+    "Mavic",
+    "Avata",
+    "FPV",
+    "Goggles",
+    "RC",
+    "Phantom",
+    "Inspire",
+    "Matrice",
+    "Dock",
+    "AeroScope",
+    "Zenmuse",
+    "FlyCart",
+    "Agras",
+    "Osmo",
+    "Ronin",
+    "Mic",
+    "RoboMaster",
+    "Avinox",
+    "Hasselblad",
+    "Power",
+    "ROMO",
+    "OEM"
+  ],
+  "products": [
+    {
+      "id": "wa160",
+      "name": "DJI Aircraft WA160",
+      "series": "Mini",
+      "aliases": [
+        "WA160"
+      ],
+      "seedModules": [
+        {
+          "id": "0802",
+          "name": "WA160_E3"
+        },
+        {
+          "id": "2603",
+          "name": "Sensor_2603"
+        }
+      ]
+    },
+    {
+      "id": "wa150",
+      "name": "Mini 5 Pro",
+      "series": "Mini"
+    },
+    {
+      "id": "wa140",
+      "name": "Mini 4 Pro",
+      "series": "Mini"
+    },
+    {
+      "id": "wa1617",
+      "name": "Mini 4K",
+      "series": "Mini",
+      "djiSlug": "mini-2-se"
+    },
+    {
+      "id": "wm162",
+      "name": "Mini 3 Pro",
+      "series": "Mini"
+    },
+    {
+      "id": "wm163",
+      "name": "Mini 3",
+      "series": "Mini"
+    },
+    {
+      "id": "wm1615",
+      "name": "Mini 2 SE",
+      "series": "Mini"
+    },
+    {
+      "id": "wm1619",
+      "name": "Mini 4K / Mini 2 SE Variant",
+      "series": "Mini",
+      "djiSlug": "mini-2-se"
+    },
+    {
+      "id": "wm161",
+      "name": "Mini 2",
+      "series": "Mini"
+    },
+    {
+      "id": "wm1635",
+      "name": "Mini 3 Variant",
+      "series": "Mini",
+      "djiSlug": "mini-3"
+    },
+    {
+      "id": "wm1605",
+      "name": "Mini SE",
+      "series": "Mini"
+    },
+    {
+      "id": "wm160",
+      "name": "Mini",
+      "series": "Mini",
+      "aliases": [
+        "Mavic Mini",
+        "Mini 1"
+      ],
+      "djiSlug": "mavic-mini"
+    },
+    {
+      "id": "wa030",
+      "name": "Neo 3",
+      "series": "Neo",
+      "aliases": [
+        "WA030"
+      ],
+      "seedModules": [
+        {
+          "id": "0802",
+          "name": "WA030_E3"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        }
+      ]
+    },
+    {
+      "id": "wa020",
+      "name": "Neo 2",
+      "series": "Neo"
+    },
+    {
+      "id": "wa521",
+      "name": "Neo",
+      "series": "Neo"
+    },
+    {
+      "id": "wa141",
+      "name": "Flip",
+      "series": "Flip"
+    },
+    {
+      "id": "wa151",
+      "name": "Lito X1",
+      "series": "Lito",
+      "djiSlug": "lito-x1"
+    },
+    {
+      "id": "wa152",
+      "name": "Lito 1",
+      "series": "Lito",
+      "djiSlug": "lito-1"
+    },
+    {
+      "id": "wm100",
+      "name": "Spark",
+      "series": "Spark"
+    },
+    {
+      "id": "wa240",
+      "name": "DJI Aircraft WA240",
+      "series": "Air",
+      "aliases": [
+        "WA240"
+      ],
+      "seedModules": [
+        {
+          "id": "1100",
+          "name": "Battery"
+        },
+        {
+          "id": "1200",
+          "name": "ESC"
+        },
+        {
+          "id": "2603",
+          "name": "Sensor_2603"
+        }
+      ]
+    },
+    {
+      "id": "wa234",
+      "name": "Air 3S",
+      "series": "Air"
+    },
+    {
+      "id": "wa233",
+      "name": "Air 3",
+      "series": "Air"
+    },
+    {
+      "id": "wm232",
+      "name": "Air 2S",
+      "series": "Air"
+    },
+    {
+      "id": "wm231",
+      "name": "Air 2",
+      "series": "Air",
+      "aliases": [
+        "Mavic Air 2"
+      ],
+      "djiSlug": "mavic-air-2"
+    },
+    {
+      "id": "wm230",
+      "name": "Air",
+      "series": "Air",
+      "aliases": [
+        "Mavic Air"
+      ],
+      "djiSlug": "mavic-air"
+    },
+    {
+      "id": "wa341",
+      "name": "Mavic 4 Pro",
+      "series": "Mavic"
+    },
+    {
+      "id": "wm261",
+      "name": "Mavic 3 Pro",
+      "series": "Mavic"
+    },
+    {
+      "id": "wm2605",
+      "name": "Mavic 3 Classic",
+      "series": "Mavic"
+    },
+    {
+      "id": "wm260",
+      "name": "Mavic 3",
+      "series": "Mavic"
+    },
+    {
+      "id": "wm265e",
+      "name": "Mavic 3E",
+      "series": "Mavic",
+      "aliases": [
+        "M3E",
+        "Mavic 3 Enterprise"
+      ],
+      "djiSlug": "mavic-3-enterprise"
+    },
+    {
+      "id": "wm265t",
+      "name": "Mavic 3T",
+      "series": "Mavic",
+      "aliases": [
+        "M3T",
+        "Mavic 3 Thermal"
+      ],
+      "djiSlug": "mavic-3-enterprise"
+    },
+    {
+      "id": "wm265m",
+      "name": "Mavic 3M",
+      "series": "Mavic",
+      "aliases": [
+        "M3M",
+        "Mavic 3 Multispectral"
+      ],
+      "djiSlug": "mavic-3-m"
+    },
+    {
+      "id": "wm240",
+      "name": "Mavic 2 Pro / Zoom",
+      "series": "Mavic",
+      "aliases": [
+        "Mavic 2 Pro",
+        "Mavic 2 Zoom"
+      ],
+      "djiSlug": "mavic-2"
+    },
+    {
+      "id": "wm247",
+      "name": "Mavic 2 Enterprise Advanced",
+      "series": "Mavic",
+      "aliases": [
+        "M2EA"
+      ],
+      "djiSlug": "mavic-2-enterprise-advanced"
+    },
+    {
+      "id": "wm246",
+      "name": "Mavic 2 Enterprise Dual",
+      "series": "Mavic",
+      "aliases": [
+        "M2ED"
+      ],
+      "djiSlug": "mavic-2-enterprise"
+    },
+    {
+      "id": "wm245",
+      "name": "Mavic 2 Enterprise",
+      "series": "Mavic",
+      "aliases": [
+        "M2E"
+      ],
+      "djiSlug": "mavic-2-enterprise"
+    },
+    {
+      "id": "wm222",
+      "name": "Mavic Pro Special",
+      "series": "Mavic",
+      "aliases": [
+        "Mavic Pro Alpine",
+        "Mavic Pro Platinum"
+      ],
+      "djiSlug": "mavic-pro-platinum"
+    },
+    {
+      "id": "wm220",
+      "name": "Mavic Pro",
+      "series": "Mavic",
+      "djiSlug": "mavic"
+    },
+    {
+      "id": "wm280",
+      "name": "DJI Aircraft WM280",
+      "series": "Mavic",
+      "aliases": [
+        "WM280"
+      ],
+      "seedModules": [
+        {
+          "id": "0802",
+          "name": "WM280_E3"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        },
+        {
+          "id": "1200",
+          "name": "ESC"
+        },
+        {
+          "id": "1202",
+          "name": "ESC2"
+        },
+        {
+          "id": "1502",
+          "name": "SDR"
+        },
+        {
+          "id": "2607",
+          "name": "Module_2607"
+        }
+      ]
+    },
+    {
+      "id": "wa720",
+      "name": "DJI Aircraft WA720",
+      "series": "Avata"
+    },
+    {
+      "id": "wa530",
+      "name": "Avata 360",
+      "series": "Avata"
+    },
+    {
+      "id": "wa525",
+      "name": "DJI Aircraft WA525",
+      "series": "Avata",
+      "aliases": [
+        "WA525"
+      ],
+      "seedModules": [
+        {
+          "id": "0802",
+          "name": "WA525_E3"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        },
+        {
+          "id": "1200",
+          "name": "ESC"
+        },
+        {
+          "id": "1202",
+          "name": "ESC2"
+        }
+      ]
+    },
+    {
+      "id": "wa520",
+      "name": "Avata 2",
+      "series": "Avata"
+    },
+    {
+      "id": "wm169",
+      "name": "Avata",
+      "series": "Avata"
+    },
+    {
+      "id": "wm170",
+      "name": "FPV",
+      "series": "FPV"
+    },
+    {
+      "id": "za5305",
+      "name": "O4 Air Unit Pro",
+      "series": "FPV",
+      "djiSlug": "o4-air-unit"
+    },
+    {
+      "id": "za530",
+      "name": "O4 Air Unit",
+      "series": "FPV",
+      "aliases": [
+        "O4 Lite"
+      ]
+    },
+    {
+      "id": "wm1695",
+      "name": "O3 Air Unit",
+      "series": "FPV"
+    },
+    {
+      "id": "wm150",
+      "name": "FPV Air Unit",
+      "series": "FPV",
+      "djiSlug": "fpv"
+    },
+    {
+      "id": "lt150",
+      "name": "FPV Air Unit Lite",
+      "series": "FPV",
+      "djiSlug": "fpv"
+    },
+    {
+      "id": "zv902",
+      "name": "Goggles 3",
+      "series": "Goggles"
+    },
+    {
+      "id": "zv901",
+      "name": "Goggles Integra",
+      "series": "Goggles"
+    },
+    {
+      "id": "zv900",
+      "name": "Goggles 2",
+      "series": "Goggles"
+    },
+    {
+      "id": "zv300",
+      "name": "Goggles N3",
+      "series": "Goggles",
+      "aliases": [
+        "Goggles N3"
+      ],
+      "djiSlug": "goggles-n3"
+    },
+    {
+      "id": "gl170",
+      "name": "Goggles FPV V2",
+      "series": "Goggles",
+      "aliases": [
+        "FPV Goggles V2"
+      ],
+      "djiSlug": "fpv"
+    },
+    {
+      "id": "gp150",
+      "name": "Goggles FPV V2 (Digital)",
+      "series": "Goggles",
+      "aliases": [
+        "FPV Goggles V2 Digital"
+      ],
+      "djiSlug": "fpv"
+    },
+    {
+      "id": "gl150",
+      "name": "Goggles FPV",
+      "series": "Goggles",
+      "aliases": [
+        "FPV Goggles"
+      ],
+      "djiSlug": "fpv"
+    },
+    {
+      "id": "gl811",
+      "name": "Goggles Racing Edition",
+      "series": "Goggles",
+      "aliases": [
+        "Goggles RE"
+      ],
+      "djiSlug": "dji-goggles-re"
+    },
+    {
+      "id": "zv811",
+      "name": "Goggles RE",
+      "series": "Goggles",
+      "djiSlug": "dji-goggles-re"
+    },
+    {
+      "id": "rc710",
+      "name": "RC Plus 3 Enterprise",
+      "series": "RC",
+      "aliases": [
+        "RC Plus 3"
+      ],
+      "djiSlug": "matrice-5t",
+      "seedVersions": [
+        {
+          "version": "01.02.0007",
+          "date": "2026-12-09"
+        },
+        {
+          "version": "01.02.0005",
+          "date": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": "rm700",
+      "name": "RC Plus",
+      "series": "RC",
+      "seedModules": [
+        {
+          "id": "0205",
+          "name": "Android_OS"
+        },
+        {
+          "id": "0600",
+          "name": "RC_MCU"
+        }
+      ]
+    },
+    {
+      "id": "rc600",
+      "name": "RC 600",
+      "series": "RC",
+      "seedModules": [
+        {
+          "id": "0605",
+          "name": "SOC"
+        },
+        {
+          "id": "1400",
+          "name": "SDR_GND"
+        }
+      ]
+    },
+    {
+      "id": "rc511",
+      "name": "DJI RC (RC511)",
+      "series": "RC",
+      "aliases": [
+        "RC511"
+      ],
+      "seedModules": [
+        {
+          "id": "0600",
+          "name": "RC_MCU"
+        }
+      ]
+    },
+    {
+      "id": "rc100",
+      "name": "RC 100",
+      "series": "RC",
+      "aliases": [
+        "RC100"
+      ]
+    },
+    {
+      "id": "rcp501",
+      "name": "Agras T10/T30 RC",
+      "series": "RC",
+      "aliases": [
+        "RCP501",
+        "T10/T30 Remote Control"
+      ]
+    },
+    {
+      "id": "rc520",
+      "name": "RC Pro 2",
+      "series": "RC"
+    },
+    {
+      "id": "rm510",
+      "name": "RC Pro",
+      "series": "RC"
+    },
+    {
+      "id": "rc331",
+      "name": "RC 2",
+      "series": "RC"
+    },
+    {
+      "id": "rm330",
+      "name": "RC",
+      "series": "RC"
+    },
+    {
+      "id": "rm500",
+      "name": "RC Smart Controller",
+      "series": "RC",
+      "aliases": [
+        "Smart Controller"
+      ],
+      "djiSlug": "smart-controller"
+    },
+    {
+      "id": "rc701",
+      "name": "RC Plus 2",
+      "series": "RC",
+      "djiSlug": "matrice-4-series"
+    },
+    {
+      "id": "rc430",
+      "name": "RC Smart Controller Enterprise",
+      "series": "RC",
+      "aliases": [
+        "Smart Controller Enterprise"
+      ],
+      "djiSlug": "smart-controller"
+    },
+    {
+      "id": "rc420",
+      "name": "Matrice 200 V2 RC",
+      "series": "RC",
+      "aliases": [
+        "Cendence S"
+      ],
+      "djiSlug": "cendence"
+    },
+    {
+      "id": "rc240",
+      "name": "Mavic 2 RC",
+      "series": "RC",
+      "djiSlug": "mavic-2"
+    },
+    {
+      "id": "rcs231",
+      "name": "RC-N1",
+      "series": "RC",
+      "aliases": [
+        "Mavic Air 2 RC"
+      ],
+      "seedModules": [
+        {
+          "id": "0600",
+          "name": "RC_MCU"
+        },
+        {
+          "id": "1301",
+          "name": "PIGEON_GND"
+        }
+      ]
+    },
+    {
+      "id": "rc230",
+      "name": "Mavic Air RC",
+      "series": "RC",
+      "djiSlug": "mavic-air"
+    },
+    {
+      "id": "rc221",
+      "name": "RC Motion 3",
+      "series": "RC"
+    },
+    {
+      "id": "rm220",
+      "name": "RC Motion 2",
+      "series": "RC"
+    },
+    {
+      "id": "rc220",
+      "name": "Mavic Pro RC",
+      "series": "RC",
+      "djiSlug": "mavic"
+    },
+    {
+      "id": "rcss170",
+      "name": "RC Motion",
+      "series": "RC",
+      "aliases": [
+        "Motion Controller"
+      ],
+      "djiSlug": "rc-motion-2"
+    },
+    {
+      "id": "rc171",
+      "name": "RC FPV 3",
+      "series": "RC",
+      "aliases": [
+        "FPV Remote Controller 3"
+      ],
+      "djiSlug": "avata-2"
+    },
+    {
+      "id": "rcjs170",
+      "name": "RC FPV 2",
+      "series": "RC",
+      "aliases": [
+        "FPV Remote Controller 2"
+      ],
+      "djiSlug": "dji-fpv"
+    },
+    {
+      "id": "rc150",
+      "name": "RC FPV",
+      "series": "RC",
+      "aliases": [
+        "FPV Remote Controller"
+      ],
+      "djiSlug": "dji-fpv"
+    },
+    {
+      "id": "rc160",
+      "name": "RC Mini",
+      "series": "RC",
+      "aliases": [
+        "Mini Remote Controller"
+      ],
+      "djiSlug": "mavic-mini"
+    },
+    {
+      "id": "rc003",
+      "name": "Phantom 4 Pro+ RC",
+      "series": "RC",
+      "djiSlug": "phantom-4-pro"
+    },
+    {
+      "id": "rc002",
+      "name": "Spark RC",
+      "series": "RC",
+      "djiSlug": "spark"
+    },
+    {
+      "id": "rc001",
+      "name": "Inspire 2 / Cendence RC",
+      "series": "RC",
+      "aliases": [
+        "Cendence",
+        "GL800"
+      ],
+      "djiSlug": "cendence"
+    },
+    {
+      "id": "gl300e",
+      "name": "Phantom 4 Pro+ GL300E",
+      "series": "RC",
+      "aliases": [
+        "GL300E"
+      ]
+    },
+    {
+      "id": "gl858",
+      "name": "Inspire 2 GL858",
+      "series": "RC",
+      "aliases": [
+        "GL858"
+      ]
+    },
+    {
+      "id": "zs600a",
+      "name": "CrystalSky 5.5\"",
+      "series": "RC",
+      "aliases": [
+        "CrystalSky"
+      ],
+      "djiSlug": "crystalsky"
+    },
+    {
+      "id": "zs600b",
+      "name": "CrystalSky 7.85\"",
+      "series": "RC",
+      "aliases": [
+        "CrystalSky"
+      ],
+      "djiSlug": "crystalsky"
+    },
+    {
+      "id": "wm334",
+      "name": "Phantom 4 RTK",
+      "series": "Phantom",
+      "aliases": [
+        "P4R",
+        "P4 RTK"
+      ],
+      "djiSlug": "phantom-4-rtk"
+    },
+    {
+      "id": "wm336",
+      "name": "Phantom 4 Multispectral",
+      "series": "Phantom",
+      "aliases": [
+        "P4M"
+      ],
+      "djiSlug": "p4-multispectral"
+    },
+    {
+      "id": "wm335",
+      "name": "Phantom 4 Pro V2.0",
+      "series": "Phantom",
+      "aliases": [
+        "P4PV2"
+      ],
+      "djiSlug": "phantom-4-pro-v2"
+    },
+    {
+      "id": "wm332",
+      "name": "Phantom 4 Advanced",
+      "series": "Phantom",
+      "aliases": [
+        "P4A"
+      ],
+      "djiSlug": "phantom-4-adv"
+    },
+    {
+      "id": "wm331",
+      "name": "Phantom 4 Pro",
+      "series": "Phantom",
+      "aliases": [
+        "P4P"
+      ],
+      "djiSlug": "phantom-4-pro"
+    },
+    {
+      "id": "wm330",
+      "name": "Phantom 4",
+      "series": "Phantom",
+      "aliases": [
+        "P4"
+      ],
+      "djiSlug": "phantom-4"
+    },
+    {
+      "id": "p3x",
+      "name": "Phantom 3 Pro",
+      "series": "Phantom",
+      "aliases": [
+        "P3P",
+        "Phantom 3 Professional"
+      ],
+      "djiSlug": "phantom-3-pro"
+    },
+    {
+      "id": "p3s",
+      "name": "Phantom 3 Advanced",
+      "series": "Phantom",
+      "aliases": [
+        "P3A"
+      ],
+      "djiSlug": "phantom-3-adv"
+    },
+    {
+      "id": "p3c",
+      "name": "Phantom 3 Standard",
+      "series": "Phantom",
+      "aliases": [
+        "P3S"
+      ],
+      "djiSlug": "phantom-3-standard"
+    },
+    {
+      "id": "p3se",
+      "name": "Phantom 3 SE",
+      "series": "Phantom",
+      "aliases": [
+        "P3SE"
+      ],
+      "djiSlug": "phantom-3-se"
+    },
+    {
+      "id": "wm630",
+      "name": "Inspire 3",
+      "series": "Inspire"
+    },
+    {
+      "id": "wm620",
+      "name": "Inspire 2",
+      "series": "Inspire"
+    },
+    {
+      "id": "wm610",
+      "name": "Inspire 1",
+      "series": "Inspire",
+      "aliases": [
+        "T600",
+        "Inspire 1 Pro",
+        "Inspire 1 RAW"
+      ],
+      "djiSlug": "inspire-1"
+    },
+    {
+      "id": "ch630",
+      "name": "TB51 Charging Hub",
+      "series": "Inspire",
+      "aliases": [
+        "CH630",
+        "Inspire 3 Charging Hub"
+      ],
+      "djiSlug": "inspire-3"
+    },
+    {
+      "id": "pm355",
+      "name": "Matrice 5T",
+      "series": "Matrice",
+      "aliases": [
+        "M5T",
+        "Matrice 5"
+      ],
+      "djiSlug": "matrice-5t"
+    },
+    {
+      "id": "ea340t",
+      "name": "Matrice 5TD",
+      "series": "Matrice",
+      "aliases": [
+        "M5TD",
+        "Matrice 5"
+      ],
+      "djiSlug": "dock-4"
+    },
+    {
+      "id": "pm440",
+      "name": "Matrice 400",
+      "series": "Matrice",
+      "aliases": [
+        "M400"
+      ],
+      "djiSlug": "matrice-400"
+    },
+    {
+      "id": "pm431m",
+      "name": "Matrice 350M",
+      "series": "Matrice",
+      "djiSlug": "matrice-350-rtk"
+    },
+    {
+      "id": "pm431",
+      "name": "Matrice 350 RTK",
+      "series": "Matrice",
+      "aliases": [
+        "M350",
+        "M350 RTK"
+      ],
+      "djiSlug": "matrice-350-rtk"
+    },
+    {
+      "id": "pm430m",
+      "name": "Matrice 300M",
+      "series": "Matrice",
+      "djiSlug": "matrice-300"
+    },
+    {
+      "id": "pm430",
+      "name": "Matrice 300 RTK",
+      "series": "Matrice",
+      "aliases": [
+        "M300",
+        "M300 RTK"
+      ],
+      "djiSlug": "matrice-300"
+    },
+    {
+      "id": "pm421",
+      "name": "Matrice 210 RTK V2",
+      "series": "Matrice",
+      "djiSlug": "matrice-200-series-v2"
+    },
+    {
+      "id": "pm420",
+      "name": "Matrice 200 V2",
+      "series": "Matrice",
+      "aliases": [
+        "M200 V2",
+        "M210 V2"
+      ],
+      "djiSlug": "matrice-200-series-v2"
+    },
+    {
+      "id": "pm410",
+      "name": "Matrice 200",
+      "series": "Matrice",
+      "aliases": [
+        "M200",
+        "M210"
+      ],
+      "djiSlug": "matrice-200-series"
+    },
+    {
+      "id": "m600",
+      "name": "Matrice 600",
+      "series": "Matrice",
+      "aliases": [
+        "M600",
+        "Matrice 600 Pro"
+      ],
+      "djiSlug": "matrice600"
+    },
+    {
+      "id": "pm320m",
+      "name": "Matrice 30M",
+      "series": "Matrice",
+      "djiSlug": "matrice-30"
+    },
+    {
+      "id": "pm320",
+      "name": "Matrice 30 / 30T",
+      "series": "Matrice",
+      "aliases": [
+        "M30",
+        "M30T"
+      ],
+      "djiSlug": "matrice-30"
+    },
+    {
+      "id": "ch320",
+      "name": "BS30 Battery Station",
+      "series": "Matrice",
+      "aliases": [
+        "BS30",
+        "Matrice 30 Battery Station"
+      ],
+      "djiSlug": "tb50-battery-station"
+    },
+    {
+      "id": "bt440",
+      "name": "BS100 Battery Station",
+      "series": "Matrice",
+      "aliases": [
+        "BS100",
+        "Matrice 400 Battery Station"
+      ],
+      "djiSlug": "matrice-400"
+    },
+    {
+      "id": "bt431",
+      "name": "BS65 Battery Station",
+      "series": "Matrice",
+      "aliases": [
+        "BS65",
+        "Matrice 350 Battery Station"
+      ],
+      "djiSlug": "matrice-350-rtk"
+    },
+    {
+      "id": "bt430",
+      "name": "BS60 Battery Station",
+      "series": "Matrice",
+      "aliases": [
+        "BS60",
+        "Matrice 300 Battery Station"
+      ],
+      "djiSlug": "matrice-300"
+    },
+    {
+      "id": "wa345e",
+      "name": "Matrice 4E",
+      "series": "Matrice",
+      "aliases": [
+        "M4E"
+      ],
+      "djiSlug": "matrice-4-series"
+    },
+    {
+      "id": "wa345t",
+      "name": "Matrice 4T",
+      "series": "Matrice",
+      "aliases": [
+        "M4T"
+      ],
+      "djiSlug": "matrice-4-series"
+    },
+    {
+      "id": "ea230e",
+      "name": "Matrice 4D",
+      "series": "Matrice",
+      "aliases": [
+        "M4D"
+      ],
+      "djiSlug": "dock-3"
+    },
+    {
+      "id": "ea230t",
+      "name": "Matrice 4TD",
+      "series": "Matrice",
+      "aliases": [
+        "M4TD"
+      ],
+      "djiSlug": "dock-3"
+    },
+    {
+      "id": "ea220e",
+      "name": "Matrice 3D",
+      "series": "Matrice",
+      "aliases": [
+        "M3D"
+      ],
+      "djiSlug": "dock-2"
+    },
+    {
+      "id": "ea220t",
+      "name": "Matrice 3TD",
+      "series": "Matrice",
+      "aliases": [
+        "M3TD"
+      ],
+      "djiSlug": "dock-2"
+    },
+    {
+      "id": "pf2105",
+      "name": "DJI Platform PF2105",
+      "series": "Matrice",
+      "aliases": [
+        "PF2105"
+      ],
+      "seedModules": [
+        {
+          "id": "0500",
+          "name": "FC"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        },
+        {
+          "id": "1200",
+          "name": "ESC"
+        },
+        {
+          "id": "1202",
+          "name": "ESC2"
+        }
+      ]
+    },
+    {
+      "id": "pf2105s2",
+      "name": "DJI Platform PF2105 S2",
+      "series": "Matrice",
+      "aliases": [
+        "PF2105 S2"
+      ],
+      "seedModules": [
+        {
+          "id": "1100",
+          "name": "Battery"
+        }
+      ]
+    },
+    {
+      "id": "ea340d",
+      "name": "Dock 4",
+      "series": "Dock",
+      "djiSlug": "dock-4"
+    },
+    {
+      "id": "ea610relay",
+      "name": "O4 Relay",
+      "series": "Dock",
+      "djiSlug": "dock-4"
+    },
+    {
+      "id": "ea230d",
+      "name": "Dock 3",
+      "series": "Dock",
+      "djiSlug": "dock-3"
+    },
+    {
+      "id": "ea220d",
+      "name": "Dock 2",
+      "series": "Dock",
+      "djiSlug": "dock-2"
+    },
+    {
+      "id": "ea210",
+      "name": "Dock",
+      "series": "Dock",
+      "djiSlug": "dock"
+    },
+    {
+      "id": "ea600",
+      "name": "D-RTK 3",
+      "series": "Dock",
+      "djiSlug": "d-rtk-3"
+    },
+    {
+      "id": "ea610",
+      "name": "O4 Ground Station",
+      "series": "Dock",
+      "djiSlug": "o4-ground-station"
+    },
+    {
+      "id": "al002",
+      "name": "DJI Relay AL002",
+      "series": "Dock",
+      "aliases": [
+        "AL002",
+        "DJI Relay",
+        "DJI中继"
+      ]
+    },
+    {
+      "id": "al001",
+      "name": "DJI Relay",
+      "series": "Dock",
+      "aliases": [
+        "AL001",
+        "DJI中继"
+      ],
+      "seedModules": [
+        {
+          "id": "1102",
+          "name": "BAT"
+        },
+        {
+          "id": "1502",
+          "name": "SDR"
+        },
+        {
+          "id": "1602",
+          "name": "V1_RELAY"
+        }
+      ]
+    },
+    {
+      "id": "tp703",
+      "name": "AeroScope",
+      "series": "AeroScope",
+      "aliases": [
+        "大疆云哨",
+        "云哨",
+        "AeroScope Mobile",
+        "AeroScope Stationary"
+      ]
+    },
+    {
+      "id": "ep820",
+      "name": "Zenmuse L3",
+      "series": "Zenmuse",
+      "aliases": [
+        "L3"
+      ],
+      "djiSlug": "zenmuse-l3"
+    },
+    {
+      "id": "ep810",
+      "name": "Zenmuse L2",
+      "series": "Zenmuse",
+      "aliases": [
+        "L2"
+      ],
+      "djiSlug": "zenmuse-l2"
+    },
+    {
+      "id": "ep800",
+      "name": "Zenmuse L1",
+      "series": "Zenmuse",
+      "aliases": [
+        "L1"
+      ],
+      "djiSlug": "zenmuse-l1"
+    },
+    {
+      "id": "ep610",
+      "name": "Zenmuse EP610",
+      "series": "Zenmuse",
+      "aliases": [
+        "EP610"
+      ],
+      "seedModules": [
+        {
+          "id": "0400",
+          "name": "Gimbal"
+        },
+        {
+          "id": "0802",
+          "name": "EP610_E3"
+        },
+        {
+          "id": "1502",
+          "name": "SDR"
+        }
+      ]
+    },
+    {
+      "id": "ep300",
+      "name": "Zenmuse H30",
+      "series": "Zenmuse",
+      "aliases": [
+        "H30",
+        "H30T"
+      ],
+      "djiSlug": "zenmuse-h30-series"
+    },
+    {
+      "id": "gd620",
+      "name": "Zenmuse H30 Series",
+      "series": "Zenmuse",
+      "aliases": [
+        "H30",
+        "H30T"
+      ],
+      "djiSlug": "zenmuse-h30-series"
+    },
+    {
+      "id": "gd612",
+      "name": "Zenmuse H20N",
+      "series": "Zenmuse",
+      "aliases": [
+        "H20N"
+      ],
+      "djiSlug": "zenmuse-h20n"
+    },
+    {
+      "id": "gd610",
+      "name": "Zenmuse H20 / H20T",
+      "series": "Zenmuse",
+      "aliases": [
+        "H20",
+        "H20T"
+      ],
+      "djiSlug": "zenmuse-h20-series"
+    },
+    {
+      "id": "ep600",
+      "name": "Zenmuse P1",
+      "series": "Zenmuse",
+      "aliases": [
+        "P1"
+      ],
+      "djiSlug": "zenmuse-p1"
+    },
+    {
+      "id": "ep400",
+      "name": "Zenmuse S1 / V1",
+      "series": "Zenmuse",
+      "aliases": [
+        "S1",
+        "V1"
+      ],
+      "djiSlug": "zenmuse-s1"
+    },
+    {
+      "id": "fc550",
+      "name": "Zenmuse X5",
+      "series": "Zenmuse",
+      "aliases": [
+        "X5"
+      ],
+      "djiSlug": "zenmuse-x5"
+    },
+    {
+      "id": "fc550r",
+      "name": "Zenmuse X5R",
+      "series": "Zenmuse",
+      "aliases": [
+        "X5R"
+      ],
+      "djiSlug": "zenmuse-x5r"
+    },
+    {
+      "id": "fc350z",
+      "name": "Zenmuse Z3",
+      "series": "Zenmuse",
+      "aliases": [
+        "Z3"
+      ],
+      "djiSlug": "zenmuse-z3"
+    },
+    {
+      "id": "ta302",
+      "name": "FlyCart TA302",
+      "series": "FlyCart",
+      "aliases": [
+        "TA302"
+      ],
+      "seedModules": [
+        {
+          "id": "0802",
+          "name": "TA302_E3"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        }
+      ]
+    },
+    {
+      "id": "ta301",
+      "name": "FlyCart 200",
+      "series": "FlyCart",
+      "aliases": [
+        "FC200",
+        "TA301"
+      ],
+      "djiSlug": "flycart-200",
+      "seedVersions": [
+        {
+          "version": "01.21.0705",
+          "date": "2026-12-01"
+        },
+        {
+          "version": "01.20.1007",
+          "date": "2026-09-08"
+        }
+      ],
+      "seedModules": [
+        {
+          "id": "0500",
+          "name": "FC"
+        },
+        {
+          "id": "0802",
+          "name": "TA301_E3"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        },
+        {
+          "id": "1200",
+          "name": "ESC"
+        },
+        {
+          "id": "1202",
+          "name": "ESC2"
+        },
+        {
+          "id": "1502",
+          "name": "SDR"
+        },
+        {
+          "id": "2400",
+          "name": "Radar"
+        }
+      ]
+    },
+    {
+      "id": "ta201",
+      "name": "FlyCart 100",
+      "series": "FlyCart",
+      "aliases": [
+        "FC100"
+      ],
+      "djiSlug": "flycart-100"
+    },
+    {
+      "id": "ta101",
+      "name": "FlyCart 30",
+      "series": "FlyCart",
+      "aliases": [
+        "FC30"
+      ],
+      "djiSlug": "flycart-30"
+    },
+    {
+      "id": "ag903",
+      "name": "Agras AG903",
+      "series": "Agras",
+      "aliases": [
+        "AG903"
+      ],
+      "seedModules": [
+        {
+          "id": "0802",
+          "name": "AG903_E3"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        }
+      ]
+    },
+    {
+      "id": "ag901",
+      "name": "Agras T100",
+      "series": "Agras",
+      "aliases": [
+        "T100"
+      ],
+      "djiSlug": "t100"
+    },
+    {
+      "id": "ag821",
+      "name": "Agras AG821",
+      "series": "Agras",
+      "aliases": [
+        "AG821"
+      ],
+      "seedModules": [
+        {
+          "id": "0802",
+          "name": "AG821_E3"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        }
+      ]
+    },
+    {
+      "id": "ag813",
+      "name": "Agras AG813",
+      "series": "Agras",
+      "aliases": [
+        "AG813"
+      ],
+      "seedModules": [
+        {
+          "id": "0802",
+          "name": "AG813_E3"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        }
+      ]
+    },
+    {
+      "id": "ag812",
+      "name": "Agras AG812",
+      "series": "Agras",
+      "aliases": [
+        "AG812"
+      ],
+      "seedModules": [
+        {
+          "id": "0500",
+          "name": "FC"
+        },
+        {
+          "id": "0802",
+          "name": "AG812_E3"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        },
+        {
+          "id": "1200",
+          "name": "ESC"
+        },
+        {
+          "id": "1502",
+          "name": "SDR"
+        },
+        {
+          "id": "2400",
+          "name": "Radar"
+        }
+      ]
+    },
+    {
+      "id": "ag811",
+      "name": "Agras T70",
+      "series": "Agras",
+      "aliases": [
+        "T70",
+        "T70P"
+      ],
+      "djiSlug": "t70"
+    },
+    {
+      "id": "ag801",
+      "name": "Agras T60",
+      "series": "Agras",
+      "aliases": [
+        "T60"
+      ],
+      "djiSlug": "t60"
+    },
+    {
+      "id": "ag711",
+      "name": "Agras T70 / T100",
+      "series": "Agras",
+      "aliases": [
+        "T70",
+        "T100"
+      ]
+    },
+    {
+      "id": "ag701",
+      "name": "Agras T50",
+      "series": "Agras",
+      "aliases": [
+        "T50"
+      ],
+      "djiSlug": "t50"
+    },
+    {
+      "id": "ag603",
+      "name": "Agras RTK",
+      "series": "Agras",
+      "aliases": [
+        "Agras RTK Module"
+      ]
+    },
+    {
+      "id": "ag601",
+      "name": "Agras T40",
+      "series": "Agras",
+      "aliases": [
+        "T40"
+      ],
+      "djiSlug": "t40"
+    },
+    {
+      "id": "ag501",
+      "name": "Agras T30",
+      "series": "Agras",
+      "aliases": [
+        "T30"
+      ],
+      "djiSlug": "t30"
+    },
+    {
+      "id": "ag802",
+      "name": "Agras T25P",
+      "series": "Agras",
+      "aliases": [
+        "T25P"
+      ],
+      "djiSlug": "t25p"
+    },
+    {
+      "id": "ag700",
+      "name": "Agras T25",
+      "series": "Agras",
+      "aliases": [
+        "T25"
+      ],
+      "djiSlug": "t25"
+    },
+    {
+      "id": "ag600",
+      "name": "Agras T20P",
+      "series": "Agras",
+      "aliases": [
+        "T20P"
+      ],
+      "djiSlug": "t20p"
+    },
+    {
+      "id": "ag411",
+      "name": "Agras T20",
+      "series": "Agras",
+      "aliases": [
+        "T20"
+      ],
+      "djiSlug": "t20"
+    },
+    {
+      "id": "ag410",
+      "name": "Agras T16",
+      "series": "Agras",
+      "aliases": [
+        "T16"
+      ],
+      "djiSlug": "t16"
+    },
+    {
+      "id": "ag500",
+      "name": "Agras T10",
+      "series": "Agras",
+      "aliases": [
+        "T10"
+      ],
+      "djiSlug": "t10"
+    },
+    {
+      "id": "ag408",
+      "name": "Agras MG-1S",
+      "series": "Agras",
+      "aliases": [
+        "MG-1S"
+      ],
+      "djiSlug": "mg-1s"
+    },
+    {
+      "id": "ag407",
+      "name": "Agras MG-1P",
+      "series": "Agras",
+      "aliases": [
+        "MG-1P"
+      ],
+      "djiSlug": "mg-1p"
+    },
+    {
+      "id": "ag406",
+      "name": "Agras MG-1A",
+      "series": "Agras",
+      "aliases": [
+        "MG-1A"
+      ],
+      "djiSlug": "mg-1"
+    },
+    {
+      "id": "ch802",
+      "name": "T25P/T60 Battery Station",
+      "series": "Agras",
+      "aliases": [
+        "CH802"
+      ]
+    },
+    {
+      "id": "ch902",
+      "name": "C12000 Battery Charger",
+      "series": "Agras",
+      "aliases": [
+        "CH902",
+        "C12000",
+        "CC15"
+      ]
+    },
+    {
+      "id": "ch901",
+      "name": "Agras Generator CH901",
+      "series": "Agras",
+      "aliases": [
+        "CH901"
+      ]
+    },
+    {
+      "id": "ch711",
+      "name": "Agras Generator CH711",
+      "series": "Agras",
+      "aliases": [
+        "CH711"
+      ]
+    },
+    {
+      "id": "ch712",
+      "name": "Agras Charger CH712",
+      "series": "Agras",
+      "aliases": [
+        "CH712"
+      ]
+    },
+    {
+      "id": "ch702",
+      "name": "Agras Charger CH702",
+      "series": "Agras",
+      "aliases": [
+        "CH702",
+        "DB2212",
+        "DB1050"
+      ]
+    },
+    {
+      "id": "ch602",
+      "name": "Agras Charger CH602",
+      "series": "Agras",
+      "aliases": [
+        "CH602",
+        "DB2212",
+        "DB1050"
+      ]
+    },
+    {
+      "id": "ch101",
+      "name": "C8000 Battery Station",
+      "series": "Agras",
+      "aliases": [
+        "CH101",
+        "C8000"
+      ]
+    },
+    {
+      "id": "ac207",
+      "name": "Osmo Action AC207",
+      "series": "Osmo",
+      "aliases": [
+        "AC207",
+        "Action AC207"
+      ],
+      "seedModules": [
+        {
+          "id": "0105",
+          "name": "Sensor_0105"
+        },
+        {
+          "id": "0802",
+          "name": "AC207_E3"
+        },
+        {
+          "id": "1503",
+          "name": "RF_1503"
+        }
+      ]
+    },
+    {
+      "id": "ac206",
+      "name": "Osmo Action 6",
+      "series": "Osmo",
+      "aliases": [
+        "Action 6"
+      ],
+      "djiSlug": "osmo-action-6"
+    },
+    {
+      "id": "ac204",
+      "name": "Osmo Action 5 Pro",
+      "series": "Osmo",
+      "aliases": [
+        "Action 5 Pro"
+      ],
+      "djiSlug": "osmo-action-5-pro"
+    },
+    {
+      "id": "ac203",
+      "name": "Osmo Action 4",
+      "series": "Osmo",
+      "aliases": [
+        "Action 4"
+      ],
+      "djiSlug": "osmo-action-4"
+    },
+    {
+      "id": "ac202",
+      "name": "Osmo Action 3",
+      "series": "Osmo",
+      "aliases": [
+        "Action 3"
+      ],
+      "djiSlug": "osmo-action-3"
+    },
+    {
+      "id": "ac103",
+      "name": "Osmo Action 2",
+      "series": "Osmo",
+      "aliases": [
+        "Action 2"
+      ],
+      "djiSlug": "dji-action-2"
+    },
+    {
+      "id": "ac001",
+      "name": "Osmo Action",
+      "series": "Osmo",
+      "aliases": [
+        "Action 1"
+      ],
+      "djiSlug": "osmo-action"
+    },
+    {
+      "id": "hg224",
+      "name": "Osmo Pocket 4 Pro",
+      "series": "Osmo",
+      "aliases": [
+        "Pocket 4 Pro",
+        "Osmo Pocket 4P",
+        "Pocket 4P"
+      ],
+      "djiSlug": "osmo-pocket-4p"
+    },
+    {
+      "id": "hg215",
+      "name": "Osmo Pocket HG215",
+      "series": "Osmo",
+      "aliases": [
+        "HG215",
+        "Pocket HG215"
+      ],
+      "seedModules": [
+        {
+          "id": "0802",
+          "name": "HG215_E3"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        },
+        {
+          "id": "0400",
+          "name": "Gimbal"
+        }
+      ]
+    },
+    {
+      "id": "hg214",
+      "name": "Osmo Pocket 4",
+      "series": "Osmo",
+      "aliases": [
+        "Pocket 4"
+      ],
+      "djiSlug": "osmo-pocket-4"
+    },
+    {
+      "id": "hg212",
+      "name": "Osmo Pocket 3",
+      "series": "Osmo",
+      "aliases": [
+        "Pocket 3"
+      ],
+      "djiSlug": "osmo-pocket-3"
+    },
+    {
+      "id": "hg211",
+      "name": "Pocket 2",
+      "series": "Osmo",
+      "aliases": [
+        "Osmo Pocket 2"
+      ],
+      "djiSlug": "pocket-2"
+    },
+    {
+      "id": "ot110",
+      "name": "Osmo Pocket",
+      "series": "Osmo",
+      "aliases": [
+        "Pocket 1"
+      ],
+      "djiSlug": "osmo-pocket"
+    },
+    {
+      "id": "oq103",
+      "name": "Osmo 360 OQ103",
+      "series": "Osmo",
+      "aliases": [
+        "OQ103"
+      ],
+      "seedModules": [
+        {
+          "id": "0405",
+          "name": "IMU_0405"
+        },
+        {
+          "id": "0802",
+          "name": "OQ103_E3"
+        },
+        {
+          "id": "1503",
+          "name": "RF_1503"
+        }
+      ]
+    },
+    {
+      "id": "oq102",
+      "name": "Osmo 360 II",
+      "series": "Osmo",
+      "djiSlug": "360-2"
+    },
+    {
+      "id": "oq101",
+      "name": "Osmo 360",
+      "series": "Osmo",
+      "djiSlug": "360"
+    },
+    {
+      "id": "ow002",
+      "name": "Osmo Nano OW002",
+      "series": "Osmo",
+      "aliases": [
+        "OW002"
+      ],
+      "seedModules": [
+        {
+          "id": "0403",
+          "name": "MCU_0403"
+        },
+        {
+          "id": "0802",
+          "name": "OW002_E3"
+        }
+      ]
+    },
+    {
+      "id": "ow001",
+      "name": "Osmo Nano",
+      "series": "Osmo",
+      "djiSlug": "nano"
+    },
+    {
+      "id": "hg307",
+      "name": "Osmo Mobile SE",
+      "series": "Osmo",
+      "aliases": [
+        "OM SE"
+      ]
+    },
+    {
+      "id": "hg306",
+      "name": "Osmo Mobile 6",
+      "series": "Osmo",
+      "aliases": [
+        "OM 6"
+      ]
+    },
+    {
+      "id": "hg305",
+      "name": "OM 5",
+      "series": "Osmo",
+      "aliases": [
+        "Osmo Mobile 5"
+      ]
+    },
+    {
+      "id": "hg304",
+      "name": "OM 4",
+      "series": "Osmo",
+      "aliases": [
+        "Osmo Mobile 4"
+      ]
+    },
+    {
+      "id": "hg303",
+      "name": "Osmo Mobile 3",
+      "series": "Osmo",
+      "aliases": [
+        "OM 3"
+      ]
+    },
+    {
+      "id": "hg301",
+      "name": "Osmo Mobile 2",
+      "series": "Osmo",
+      "aliases": [
+        "OM 2"
+      ]
+    },
+    {
+      "id": "hg300",
+      "name": "Osmo Mobile",
+      "series": "Osmo",
+      "aliases": [
+        "OM 1"
+      ]
+    },
+    {
+      "id": "osmo",
+      "name": "Osmo",
+      "series": "Osmo",
+      "aliases": [
+        "Osmo X3",
+        "Osmo+",
+        "Osmo Pro",
+        "Osmo RAW"
+      ]
+    },
+    {
+      "id": "hg330",
+      "name": "Ronin 4D",
+      "series": "Ronin",
+      "djiSlug": "ronin-4d"
+    },
+    {
+      "id": "hg715",
+      "name": "RS 5",
+      "series": "Ronin",
+      "aliases": [
+        "Ronin RS 5",
+        "HG715"
+      ],
+      "djiSlug": "rs-5"
+    },
+    {
+      "id": "hg714",
+      "name": "RS 4 Mini",
+      "series": "Ronin",
+      "aliases": [
+        "Ronin RS 4 Mini",
+        "HG714"
+      ],
+      "djiSlug": "rs-4-mini"
+    },
+    {
+      "id": "hg709",
+      "name": "RS 4 Pro",
+      "series": "Ronin",
+      "aliases": [
+        "Ronin RS 4 Pro"
+      ],
+      "djiSlug": "rs-4-pro"
+    },
+    {
+      "id": "hg708",
+      "name": "RS 4",
+      "series": "Ronin",
+      "aliases": [
+        "Ronin RS 4"
+      ],
+      "djiSlug": "rs-4"
+    },
+    {
+      "id": "hg707",
+      "name": "RS 3 Mini",
+      "series": "Ronin",
+      "aliases": [
+        "Ronin RS 3 Mini"
+      ],
+      "djiSlug": "rs-3-mini"
+    },
+    {
+      "id": "hg706",
+      "name": "RS 3 Pro",
+      "series": "Ronin",
+      "aliases": [
+        "Ronin RS 3 Pro"
+      ],
+      "djiSlug": "rs-3-pro"
+    },
+    {
+      "id": "hg705",
+      "name": "RS 3",
+      "series": "Ronin",
+      "aliases": [
+        "Ronin RS 3"
+      ],
+      "djiSlug": "rs-3",
+      "seedModules": [
+        {
+          "id": "0400",
+          "name": "IMU"
+        },
+        {
+          "id": "0401",
+          "name": "Pitch"
+        },
+        {
+          "id": "0402",
+          "name": "Roll"
+        },
+        {
+          "id": "0507",
+          "name": "GCU"
+        },
+        {
+          "id": "0701",
+          "name": "BLE"
+        }
+      ]
+    },
+    {
+      "id": "hg704",
+      "name": "RSC 2",
+      "series": "Ronin",
+      "aliases": [
+        "Ronin RSC 2"
+      ],
+      "djiSlug": "rsc-2"
+    },
+    {
+      "id": "hg703",
+      "name": "RS 2",
+      "series": "Ronin",
+      "aliases": [
+        "Ronin RS 2"
+      ],
+      "djiSlug": "rs-2"
+    },
+    {
+      "id": "hg702",
+      "name": "Ronin-SC",
+      "series": "Ronin",
+      "djiSlug": "ronin-sc"
+    },
+    {
+      "id": "hg701",
+      "name": "Ronin-S",
+      "series": "Ronin",
+      "djiSlug": "ronin-s"
+    },
+    {
+      "id": "df101",
+      "name": "Ronin Focus Pro",
+      "series": "Ronin",
+      "aliases": [
+        "Focus Pro"
+      ],
+      "djiSlug": "focus-pro"
+    },
+    {
+      "id": "asft01",
+      "name": "Ronin LiDAR Range Finder",
+      "series": "Ronin",
+      "aliases": [
+        "LiDAR Range Finder"
+      ],
+      "djiSlug": "focus-pro"
+    },
+    {
+      "id": "asvl01",
+      "name": "Ronin Transmission",
+      "series": "Ronin",
+      "aliases": [
+        "Video Transmitter"
+      ],
+      "djiSlug": "transmission"
+    },
+    {
+      "id": "asvl001",
+      "name": "DJI Transmission",
+      "series": "Ronin",
+      "aliases": [
+        "Video Transmission"
+      ],
+      "djiSlug": "transmission"
+    },
+    {
+      "id": "dt200tx",
+      "name": "DJI SDR Transmission TX",
+      "series": "Ronin",
+      "aliases": [
+        "DT200TX",
+        "SDR Transmission"
+      ],
+      "djiSlug": "sdr-transmission"
+    },
+    {
+      "id": "dt200rx",
+      "name": "DJI SDR Transmission RX",
+      "series": "Ronin",
+      "aliases": [
+        "DT200RX",
+        "SDR Transmission"
+      ],
+      "djiSlug": "sdr-transmission"
+    },
+    {
+      "id": "dt101rx",
+      "name": "DJI Video Receiver",
+      "series": "Ronin",
+      "aliases": [
+        "DT101RX",
+        "Video Receiver"
+      ],
+      "djiSlug": "transmission"
+    },
+    {
+      "id": "dm304",
+      "name": "DJI Mic Mini 2S",
+      "series": "Mic",
+      "aliases": [
+        "Mic Mini 2S",
+        "DM304"
+      ],
+      "djiSlug": "mic-mini-2s",
+      "seedModules": [
+        {
+          "id": "0501",
+          "name": "VT17C"
+        },
+        {
+          "id": "1101",
+          "name": "DM304_CBOX"
+        },
+        {
+          "id": "2601",
+          "name": "DM304_TX"
+        },
+        {
+          "id": "2602",
+          "name": "DM304_RX"
+        }
+      ]
+    },
+    {
+      "id": "dm303",
+      "name": "DJI Mic 3",
+      "series": "Mic",
+      "aliases": [
+        "Mic 3",
+        "DM303",
+        "DJI Mic"
+      ],
+      "djiSlug": "mic-3"
+    },
+    {
+      "id": "dm300",
+      "name": "DJI Mic DM300",
+      "series": "Mic",
+      "aliases": [
+        "DM300"
+      ],
+      "seedModules": [
+        {
+          "id": "0501",
+          "name": "MCU_0501"
+        }
+      ]
+    },
+    {
+      "id": "dm203",
+      "name": "DJI Mic Mini 2",
+      "series": "Mic",
+      "aliases": [
+        "Mic Mini 2",
+        "DM203"
+      ],
+      "djiSlug": "mic-mini-2"
+    },
+    {
+      "id": "dmt03",
+      "name": "DJI Mic Mini",
+      "series": "Mic",
+      "aliases": [
+        "Mic Mini"
+      ],
+      "djiSlug": "mic-mini"
+    },
+    {
+      "id": "dmt02",
+      "name": "DJI Mic 2",
+      "series": "Mic",
+      "aliases": [
+        "Mic 2"
+      ],
+      "djiSlug": "mic-2"
+    },
+    {
+      "id": "dmt01",
+      "name": "DJI Mic",
+      "series": "Mic",
+      "djiSlug": "mic"
+    },
+    {
+      "id": "xw607",
+      "name": "RoboMaster S1",
+      "series": "RoboMaster",
+      "aliases": [
+        "机甲大师 S1",
+        "S1"
+      ],
+      "djiSlug": "robomaster-s1"
+    },
+    {
+      "id": "eb110",
+      "name": "Avinox EB110",
+      "series": "Avinox",
+      "aliases": [
+        "EB110",
+        "E-Bike"
+      ],
+      "seedModules": [
+        {
+          "id": "0800",
+          "name": "Main_0800"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        }
+      ]
+    },
+    {
+      "id": "eb100",
+      "name": "Avinox Drive System",
+      "series": "Avinox",
+      "aliases": [
+        "Avinox",
+        "E-Bike"
+      ]
+    },
+    {
+      "id": "ec174",
+      "name": "Hasselblad X1D II 50C",
+      "series": "Hasselblad",
+      "aliases": [
+        "X1D II"
+      ]
+    },
+    {
+      "id": "ec172",
+      "name": "Hasselblad X1D",
+      "series": "Hasselblad",
+      "aliases": [
+        "X1D"
+      ]
+    },
+    {
+      "id": "dy501",
+      "name": "Power DY501",
+      "series": "Power",
+      "aliases": [
+        "DY501"
+      ],
+      "seedModules": [
+        {
+          "id": "1100",
+          "name": "Battery"
+        },
+        {
+          "id": "1105",
+          "name": "BMS_1105"
+        },
+        {
+          "id": "1106",
+          "name": "BMS_1106"
+        },
+        {
+          "id": "1107",
+          "name": "BMS_1107"
+        }
+      ]
+    },
+    {
+      "id": "dy411",
+      "name": "Power Auro 2000 Elite",
+      "series": "Power",
+      "djiSlug": "power-auro-2000-elite"
+    },
+    {
+      "id": "dy401",
+      "name": "Power 2000",
+      "series": "Power",
+      "djiSlug": "power-2000"
+    },
+    {
+      "id": "dy303",
+      "name": "Power 1000 Mini",
+      "series": "Power",
+      "djiSlug": "power-1000-mini"
+    },
+    {
+      "id": "dy302",
+      "name": "Power 1000 V2",
+      "series": "Power",
+      "djiSlug": "power-1000-v2"
+    },
+    {
+      "id": "dy301p",
+      "name": "Power 1000 Pro",
+      "series": "Power",
+      "djiSlug": "power-1000"
+    },
+    {
+      "id": "dy301",
+      "name": "Power 1000",
+      "series": "Power",
+      "djiSlug": "power-1000",
+      "seedModules": [
+        {
+          "id": "1105",
+          "name": "BMS_1105"
+        }
+      ]
+    },
+    {
+      "id": "dy201",
+      "name": "Power 500",
+      "series": "Power",
+      "djiSlug": "power-500"
+    },
+    {
+      "id": "cr830",
+      "name": "ROMO CR830",
+      "series": "ROMO",
+      "aliases": [
+        "CR830"
+      ],
+      "seedModules": [
+        {
+          "id": "0500",
+          "name": "MCU_0500"
+        },
+        {
+          "id": "0501",
+          "name": "MCU_0501"
+        },
+        {
+          "id": "0502",
+          "name": "MCU_0502"
+        },
+        {
+          "id": "0506",
+          "name": "MCU_0506"
+        },
+        {
+          "id": "0507",
+          "name": "MCU_0507"
+        },
+        {
+          "id": "0600",
+          "name": "Base"
+        },
+        {
+          "id": "0602",
+          "name": "MCU_0602"
+        },
+        {
+          "id": "0603",
+          "name": "MCU_0603"
+        },
+        {
+          "id": "0802",
+          "name": "CR830_E3"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        },
+        {
+          "id": "1200",
+          "name": "ESC"
+        },
+        {
+          "id": "1207",
+          "name": "Motor_1207"
+        },
+        {
+          "id": "2706",
+          "name": "Sensor_2706"
+        }
+      ]
+    },
+    {
+      "id": "cr820",
+      "name": "ROMO 2",
+      "series": "ROMO"
+    },
+    {
+      "id": "cr810",
+      "name": "ROMO",
+      "series": "ROMO"
+    },
+    {
+      "id": "cr800",
+      "name": "ROMO CR800",
+      "series": "ROMO",
+      "aliases": [
+        "CR800"
+      ],
+      "seedModules": [
+        {
+          "id": "0802",
+          "name": "CR800_E3"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        },
+        {
+          "id": "1200",
+          "name": "ESC"
+        }
+      ]
+    },
+    {
+      "id": "wa1616",
+      "name": "Specta Mini",
+      "series": "OEM",
+      "aliases": [
+        "Specta",
+        "Cogito Specta Mini",
+        "WA1616"
+      ]
+    },
+    {
+      "id": "specta",
+      "name": "Specta Air",
+      "series": "OEM",
+      "aliases": [
+        "Specta",
+        "Cogito Specta Air"
+      ],
+      "seedModules": [
+        {
+          "id": "0105",
+          "name": "Camera_0105"
+        },
+        {
+          "id": "0802",
+          "name": "SPECTA_E3"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        },
+        {
+          "id": "1200",
+          "name": "ESC"
+        },
+        {
+          "id": "1202",
+          "name": "ESC2"
+        },
+        {
+          "id": "1502",
+          "name": "SDR"
+        }
+      ]
+    },
+    {
+      "id": "am01",
+      "name": "AM01 (WA146)",
+      "series": "OEM",
+      "aliases": [
+        "AM01",
+        "WA146",
+        "SkyRover X1"
+      ],
+      "seedModules": [
+        {
+          "id": "0802",
+          "name": "AM01_E3"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        },
+        {
+          "id": "1200",
+          "name": "ESC"
+        },
+        {
+          "id": "1502",
+          "name": "SDR"
+        }
+      ]
+    },
+    {
+      "id": "am02",
+      "name": "AM02",
+      "series": "OEM",
+      "aliases": [
+        "AM02"
+      ],
+      "seedModules": [
+        {
+          "id": "0802",
+          "name": "AM02_E3"
+        },
+        {
+          "id": "1100",
+          "name": "Battery"
+        },
+        {
+          "id": "1200",
+          "name": "ESC"
+        }
+      ]
+    },
+    {
+      "id": "wa146",
+      "name": "WA146",
+      "series": "OEM",
+      "aliases": [
+        "WA146",
+        "AM01"
+      ],
+      "seedModules": [
+        {
+          "id": "0802",
+          "name": "WA146_E3"
+        },
+        {
+          "id": "1502",
+          "name": "SDR"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# Local-only SQLite cache and logs (never published with static site)
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Secrets / local environment
+.env
+.env.*
+!.env.example
+
+# Build archives
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend
+web/node_modules/
+web/dist/
+web/public/data/
+web/public/images/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
